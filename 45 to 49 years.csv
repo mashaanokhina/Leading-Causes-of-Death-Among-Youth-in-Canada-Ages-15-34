@@ -1,0 +1,53 @@
+﻿Leading causes of death (ICD-10) 14 15 16,Characteristics,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023
+Salmonella infections  [A01-A02],Number of deaths,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+"Shigellosis and amoebiasis  [A03, A06]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tuberculosis  [A16-A19],Number of deaths,3,1,2,1,3,2,5,4,2,3,1,0,3,4,2,2,3,2,3,2,6,0,1,3
+Whooping cough  [A37],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Scarlet fever and erysipelas  [A38, A46]",Number of deaths,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Meningococcal infection  [A39],Number of deaths,1,0,0,1,1,1,1,1,1,0,2,0,1,0,0,0,0,0,0,1,0,0,0,0
+Sepsis  [A40-A41],Number of deaths,19,28,36,30,26,32,40,26,33,32,21,27,27,24,24,24,13,27,16,28,27,25,19,26
+Syphilis  [A50-A53],Number of deaths,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Acute poliomyelitis  [A80],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Arthropod-borne viral encephalitis  [A83-A84, A85.2]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Measles  [B05],Number of deaths,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Viral hepatitis  [B15-B19],Number of deaths,19,57,67,51,56,53,60,42,40,34,40,35,48,37,38,24,22,26,22,16,8,5,5,3
+Human immunodeficiency virus [HIV] disease  [B20-B24],Number of deaths,77,73,64,76,76,89,78,91,98,78,82,61,59,47,47,27,24,14,18,9,15,20,12,16
+Malaria  [B50-B54],Number of deaths,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Malignant neoplasms  [C00-C97],Number of deaths,"1,914","2,043","2,061","2,110","2,108","2,092","2,021","2,067","2,033","2,035","1,834","1,832","1,712","1,588","1,538","1,382","1,363","1,407","1,228","1,243","1,189","1,142","1,212","1,201"
+"In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behaviour  [D00-D48]",Number of deaths,24,34,36,28,26,28,28,20,27,23,14,17,25,19,28,15,29,8,18,17,14,11,17,17
+Anaemias  [D50-D64],Number of deaths,2,8,3,4,3,5,2,3,5,2,4,2,5,3,2,2,4,3,0,2,1,3,4,7
+Diabetes mellitus  [E10-E14],Number of deaths,99,119,136,122,107,140,121,117,135,112,134,121,130,121,107,111,122,119,136,121,121,112,126,118
+Nutritional deficiencies  [E40-E64],Number of deaths,2,1,5,3,0,4,8,3,4,1,2,3,3,2,0,3,0,5,2,2,3,1,6,2
+"Meningitis  [G00, G03]",Number of deaths,2,2,3,4,2,4,3,2,8,6,3,6,3,5,2,1,3,5,4,6,2,2,4,4
+Parkinson's disease  [G20-G21],Number of deaths,2,3,0,2,1,2,1,2,1,0,2,2,1,0,1,0,3,1,1,3,3,1,4,3
+Alzheimer's disease  [G30],Number of deaths,4,5,5,2,2,5,7,4,2,5,3,1,4,1,2,0,2,1,1,0,2,1,0,4
+"Diseases of heart  [I00-I09, I11, I13, I20-I51]",Number of deaths,807,825,850,878,860,840,827,863,846,843,780,729,710,671,624,580,604,564,563,573,640,581,618,555
+"Essential hypertension and hypertensive renal disease  [I10, I12, I15]",Number of deaths,5,4,6,11,3,11,7,5,9,5,6,16,8,10,9,13,10,6,9,9,6,3,8,9
+Cerebrovascular diseases  [I60-I69],Number of deaths,174,158,136,135,154,167,144,178,178,143,139,164,125,123,117,106,117,113,101,129,119,114,140,104
+Atherosclerosis  [I70],Number of deaths,6,1,3,11,15,7,6,9,4,3,8,5,1,0,3,2,4,2,1,1,2,1,1,2
+Aortic aneurysm and dissection  [I71],Number of deaths,19,28,8,18,15,43,23,24,24,22,21,17,19,20,24,28,21,24,26,26,35,26,28,30
+Influenza and pneumonia  [J09-J18],Number of deaths,43,40,38,36,50,64,69,70,71,118,61,63,52,66,67,57,62,66,54,65,63,36,58,53
+Acute bronchitis and bronchiolitis  [J20-J21],Number of deaths,1,1,0,0,2,1,0,1,2,1,0,0,2,0,0,1,0,0,0,0,0,0,0,1
+Chronic lower respiratory diseases  [J40-J47],Number of deaths,44,35,41,53,46,40,50,57,49,45,61,46,45,45,46,52,34,42,45,28,36,33,33,34
+"Pneumoconioses and chemical effects  [J60-J66, J68]",Number of deaths,2,1,0,0,0,2,2,0,4,6,5,3,0,0,0,0,1,0,0,0,2,1,0,0
+Pneumonitis due to solids and liquids  [J69],Number of deaths,10,9,15,10,14,15,14,13,16,17,15,8,15,10,9,8,7,9,7,6,7,9,15,6
+Peptic ulcer  [K25-K28],Number of deaths,12,8,8,11,8,10,14,7,13,9,8,9,10,12,10,7,12,6,9,9,11,10,8,15
+Diseases of appendix  [K35-K38],Number of deaths,1,2,1,1,0,1,1,4,0,3,0,1,0,2,0,2,2,1,2,1,1,1,4,1
+Hernia  [K40-K46],Number of deaths,2,3,1,1,2,8,1,3,2,3,5,2,3,3,4,2,4,4,9,4,3,6,7,4
+"Chronic liver disease and cirrhosis  [K70, K73-K74]",Number of deaths,163,182,187,188,162,172,206,221,205,203,203,187,192,229,171,201,173,163,179,185,245,263,250,213
+Cholelithiasis and other disorders of gallbladder  [K80-K82],Number of deaths,2,1,3,3,6,3,4,2,4,7,6,2,3,2,6,3,6,0,5,5,6,3,3,4
+"Nephritis, nephrotic syndrome and nephrosis  [N00-N07, N17-N19, N25-N27]",Number of deaths,34,33,27,23,27,16,25,29,27,17,37,18,26,18,17,13,16,26,23,21,28,20,31,30
+"Infections of kidney  [N10-N12, N13.6, N15.1]",Number of deaths,3,0,1,0,4,1,3,6,1,5,0,1,4,0,4,1,3,4,2,5,3,5,3,2
+Hyperplasia of prostate  [N40],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Inflammatory diseases of female pelvic organs  [N70-N76],Number of deaths,1,0,0,0,0,1,0,1,1,2,1,0,1,0,0,0,1,1,0,0,1,1,1,0
+"Pregnancy, childbirth and the puerperium  [O00-O99]",Number of deaths,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,2,1,0,0,2,2
+Certain conditions originating in the perinatal period  [P00-P96],Number of deaths,0,0,1,0,0,0,1,0,1,0,0,1,0,1,1,0,1,3,0,0,0,0,0,0
+"Congenital malformations, deformations and chromosomal abnormalities  [Q00-Q99]",Number of deaths,37,32,29,39,28,49,47,44,35,49,44,41,42,42,30,34,42,42,50,48,37,23,44,37
+"COVID-19  [U07.1, U07.2, U10.9]",Number of deaths,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,..,65,250,112,22
+"Accidents (unintentional injuries)  [V01-X59, Y85-Y86]",Number of deaths,531,518,558,518,534,609,600,606,602,638,634,588,591,539,556,531,587,817,788,666,945,"1,058","1,034","1,074"
+"Intentional self-harm (suicide)  [X60-X84, Y87.0]",Number of deaths,399,457,437,454,446,476,459,486,468,491,502,446,463,472,476,460,387,419,437,391,361,321,364,323
+"Assault (homicide)  [X85-Y09, Y87.1]",Number of deaths,31,33,35,23,45,42,30,35,56,42,52,44,37,32,34,31,30,44,38,40,35,34,37,25
+"Legal intervention  [Y35, Y89.0]",Number of deaths,1,0,1,0,2,2,0,1,1,3,2,4,1,4,1,5,2,1,0,2,3,1,1,2
+"Operations of war and their sequelae  [Y36, Y89.1]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+"Complications of medical and surgical care  [U12.9, Y40-Y84, Y88]",Number of deaths,6,4,6,5,3,4,4,5,4,5,4,4,1,2,0,2,4,1,3,3,2,4,4,5
+Other causes of death 18,Number of deaths,712,739,762,877,838,786,917,804,789,835,739,766,743,778,689,662,832,635,664,673,874,"1,019","1,036","1,183"

@@ -1,0 +1,53 @@
+﻿Leading causes of death (ICD-10) 14 15 16,Characteristics,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023
+Salmonella infections  [A01-A02],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+"Shigellosis and amoebiasis  [A03, A06]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tuberculosis  [A16-A19],Number of deaths,0,0,0,0,0,0,3,0,1,0,0,0,0,0,0,0,2,1,0,1,0,1,0,1
+Whooping cough  [A37],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Scarlet fever and erysipelas  [A38, A46]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Meningococcal infection  [A39],Number of deaths,7,4,2,4,1,3,0,1,2,0,2,1,3,0,1,1,0,0,0,1,0,1,1,0
+Sepsis  [A40-A41],Number of deaths,1,2,1,5,0,4,3,5,3,3,5,2,0,3,1,1,1,1,2,2,3,0,2,1
+Syphilis  [A50-A53],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Acute poliomyelitis  [A80],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Arthropod-borne viral encephalitis  [A83-A84, A85.2]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Measles  [B05],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Viral hepatitis  [B15-B19],Number of deaths,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Human immunodeficiency virus [HIV] disease  [B20-B24],Number of deaths,1,1,0,1,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+Malaria  [B50-B54],Number of deaths,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Malignant neoplasms  [C00-C97],Number of deaths,82,77,56,83,66,61,62,64,59,71,59,68,61,56,59,59,58,50,46,72,69,61,57,54
+"In situ neoplasms, benign neoplasms and neoplasms of uncertain or unknown behaviour  [D00-D48]",Number of deaths,6,6,5,1,2,4,6,2,1,5,6,2,1,4,1,2,1,3,1,1,4,4,1,4
+Anaemias  [D50-D64],Number of deaths,1,1,2,0,1,0,3,5,0,0,1,3,1,0,1,3,0,1,2,1,3,1,0,0
+Diabetes mellitus  [E10-E14],Number of deaths,3,3,3,3,4,4,4,8,4,2,1,6,2,3,5,3,4,6,4,2,6,3,8,6
+Nutritional deficiencies  [E40-E64],Number of deaths,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Meningitis  [G00, G03]",Number of deaths,1,1,0,0,1,0,2,1,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0
+Parkinson's disease  [G20-G21],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alzheimer's disease  [G30],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Diseases of heart  [I00-I09, I11, I13, I20-I51]",Number of deaths,26,30,26,19,20,27,25,22,18,28,21,20,18,16,20,8,9,11,15,18,17,11,14,6
+"Essential hypertension and hypertensive renal disease  [I10, I12, I15]",Number of deaths,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Cerebrovascular diseases  [I60-I69],Number of deaths,5,3,5,7,6,8,9,5,5,4,2,3,1,5,2,2,3,10,6,2,3,7,4,5
+Atherosclerosis  [I70],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Aortic aneurysm and dissection  [I71],Number of deaths,0,0,0,0,2,1,1,1,1,1,0,1,0,0,1,1,0,1,0,0,1,0,0,0
+Influenza and pneumonia  [J09-J18],Number of deaths,3,5,6,5,7,6,6,7,6,12,7,5,3,2,4,7,6,3,8,4,5,1,8,2
+Acute bronchitis and bronchiolitis  [J20-J21],Number of deaths,0,1,0,0,0,0,0,0,0,0,2,1,0,1,0,0,0,0,0,0,0,0,1,0
+Chronic lower respiratory diseases  [J40-J47],Number of deaths,5,6,3,3,5,2,7,4,3,2,4,3,2,2,3,3,2,6,1,2,4,1,0,3
+"Pneumoconioses and chemical effects  [J60-J66, J68]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pneumonitis due to solids and liquids  [J69],Number of deaths,2,0,1,2,1,2,2,0,4,3,1,1,0,2,2,1,1,1,1,1,0,1,1,0
+Peptic ulcer  [K25-K28],Number of deaths,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,1,0,0
+Diseases of appendix  [K35-K38],Number of deaths,0,1,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,1,1,1,0,0,0,0
+Hernia  [K40-K46],Number of deaths,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0
+"Chronic liver disease and cirrhosis  [K70, K73-K74]",Number of deaths,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,2,1,1,1
+Cholelithiasis and other disorders of gallbladder  [K80-K82],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0
+"Nephritis, nephrotic syndrome and nephrosis  [N00-N07, N17-N19, N25-N27]",Number of deaths,1,3,3,4,0,3,1,3,0,0,1,1,1,0,3,0,1,0,0,0,0,0,0,1
+"Infections of kidney  [N10-N12, N13.6, N15.1]",Number of deaths,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+Hyperplasia of prostate  [N40],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Inflammatory diseases of female pelvic organs  [N70-N76],Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Pregnancy, childbirth and the puerperium  [O00-O99]",Number of deaths,1,0,0,0,1,1,1,3,1,1,1,0,0,0,1,1,0,0,1,0,1,0,0,0
+Certain conditions originating in the perinatal period  [P00-P96],Number of deaths,0,0,0,0,0,0,1,2,2,1,0,0,1,1,0,2,0,0,1,1,0,2,1,1
+"Congenital malformations, deformations and chromosomal abnormalities  [Q00-Q99]",Number of deaths,22,30,19,18,16,18,22,17,17,24,10,13,21,16,20,7,18,11,24,17,14,21,12,18
+"COVID-19  [U07.1, U07.2, U10.9]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,7,2,3
+"Accidents (unintentional injuries)  [V01-X59, Y85-Y86]",Number of deaths,502,472,454,444,414,458,466,405,397,360,391,314,339,275,250,239,232,291,262,246,261,238,274,245
+"Intentional self-harm (suicide)  [X60-X84, Y87.0]",Number of deaths,225,207,215,216,210,213,152,185,208,202,198,202,227,168,209,203,185,232,230,222,185,198,203,155
+"Assault (homicide)  [X85-Y09, Y87.1]",Number of deaths,41,42,43,36,39,51,55,61,58,66,45,46,26,36,25,24,29,49,36,39,43,40,33,24
+"Legal intervention  [Y35, Y89.0]",Number of deaths,0,0,0,1,0,1,0,1,3,2,2,2,0,1,1,1,0,2,0,0,0,0,0,0
+"Operations of war and their sequelae  [Y36, Y89.1]",Number of deaths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Complications of medical and surgical care  [U12.9, Y40-Y84, Y88]",Number of deaths,1,1,0,4,2,1,1,2,1,1,1,1,0,1,1,0,0,0,0,0,1,0,1,1
+Other causes of death 18,Number of deaths,113,135,133,126,135,115,149,150,98,97,104,118,109,113,109,130,133,73,106,109,115,187,202,274
